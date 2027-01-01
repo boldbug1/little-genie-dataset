@@ -1,0 +1,68 @@
+{
+  "game": "The Legend of Zelda: The Minish Cap (USA, GBA)",
+  "iteration": 1,
+  "resolution": [
+    240,
+    160
+  ],
+  "fps": 20,
+  "raw_frame_skip": 3,
+  "video_codec": "libx264 yuv444p crf=12",
+  "action_buttons": [
+    "up",
+    "down",
+    "left",
+    "right",
+    "a",
+    "b",
+    "l",
+    "r",
+    "start",
+    "select"
+  ],
+  "action_schema": {
+    "action_masks": "uint16 (T,) OR'd 10-bit bitmask across FRAME_SKIP raw ticks",
+    "action_bits": "uint8 (T, 10) unpacked multi-hot bits",
+    "action_duty": "float32 (T, 10) fraction of raw ticks held per button",
+    "raw_frame_idx": "int32 (T,) source ~60fps frame index",
+    "is_transition": "uint8 (T,) black/white fade flag",
+    "is_dialogue": "uint8 (T,) text-box flag",
+    "is_idle": "uint8 (T,) low-motion flag (mean L1 diff < 0.6)",
+    "pixel_diff": "float32 (T,) frame-to-frame L1 pixel motion"
+  },
+  "episodes_total": 60,
+  "episodes_train": 54,
+  "episodes_val": 6,
+  "archive_states_total": 48,
+  "archive_states_val": [
+    13,
+    23,
+    24,
+    25,
+    29,
+    47
+  ],
+  "frames_total": 36000,
+  "raw_ticks_total": 108000,
+  "duration_minutes": 30.0,
+  "avg_dialogue_rate": 0.0044,
+  "avg_transition_rate": 0.0011,
+  "avg_idle_rate": 0.2276,
+  "avg_pixel_diff": 10.348,
+  "button_active_fraction": {
+    "up": 0.2889,
+    "down": 0.2865,
+    "left": 0.2965,
+    "right": 0.2971,
+    "a": 0.0608,
+    "b": 0.0359,
+    "l": 0.0,
+    "r": 0.0919,
+    "start": 0.0,
+    "select": 0.0
+  },
+  "mp4_total_mb": 90.17,
+  "npz_total_mb": 0.35,
+  "dataset_total_mb": 90.52,
+  "wall_time_sec": 35.52
+}

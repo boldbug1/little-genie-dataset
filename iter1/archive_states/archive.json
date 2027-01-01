@@ -1,0 +1,338 @@
+[
+  {
+    "id": 0,
+    "state_path": "dataset\\iter1\\archive_states\\arc_000.state",
+    "bucket": "25ef5c082ec2",
+    "source": "start_bedroom.state",
+    "rgb_mean": 161.47
+  },
+  {
+    "id": 1,
+    "state_path": "dataset\\iter1\\archive_states\\arc_001.state",
+    "bucket": "4673722dca01",
+    "source": "downstairs_ready.state",
+    "rgb_mean": 155.17
+  },
+  {
+    "id": 2,
+    "state_path": "dataset\\iter1\\archive_states\\arc_002.state",
+    "bucket": "bc38f47e054e",
+    "source": "post_zelda.state",
+    "rgb_mean": 154.14
+  },
+  {
+    "id": 3,
+    "state_path": "dataset\\iter1\\archive_states\\arc_003.state",
+    "bucket": "8f34414cb927",
+    "source": "zone_0.state",
+    "rgb_mean": 156.26
+  },
+  {
+    "id": 4,
+    "state_path": "dataset\\iter1\\archive_states\\arc_004.state",
+    "bucket": "e41fdaae4958",
+    "source": "zone_1.state",
+    "rgb_mean": 144.76
+  },
+  {
+    "id": 5,
+    "state_path": "dataset\\iter1\\archive_states\\arc_005.state",
+    "bucket": "aa423e48dab6",
+    "source": "zone_4.state",
+    "rgb_mean": 136.6
+  },
+  {
+    "id": 6,
+    "state_path": "dataset\\iter1\\archive_states\\arc_006.state",
+    "bucket": "06e67bf5f41e",
+    "source": "zone_14.state",
+    "rgb_mean": 139.86
+  },
+  {
+    "id": 7,
+    "state_path": "dataset\\iter1\\archive_states\\arc_007.state",
+    "bucket": "b030482d8fa2",
+    "source": "zone_23.state",
+    "rgb_mean": 145.06
+  },
+  {
+    "id": 8,
+    "state_path": "dataset\\iter1\\archive_states\\arc_008.state",
+    "bucket": "4871737a633c",
+    "source": "ge_p7_ep2_s30",
+    "rgb_mean": 139.21
+  },
+  {
+    "id": 9,
+    "state_path": "dataset\\iter1\\archive_states\\arc_009.state",
+    "bucket": "52be26f91c43",
+    "source": "ge_p7_ep2_s60",
+    "rgb_mean": 136.38
+  },
+  {
+    "id": 10,
+    "state_path": "dataset\\iter1\\archive_states\\arc_010.state",
+    "bucket": "95171c9defed",
+    "source": "ge_p7_ep2_s90",
+    "rgb_mean": 137.17
+  },
+  {
+    "id": 11,
+    "state_path": "dataset\\iter1\\archive_states\\arc_011.state",
+    "bucket": "f3343ad0e43e",
+    "source": "ge_p7_ep2_s120",
+    "rgb_mean": 143.23
+  },
+  {
+    "id": 12,
+    "state_path": "dataset\\iter1\\archive_states\\arc_012.state",
+    "bucket": "cfe68fb6cc91",
+    "source": "ge_p7_ep2_s480",
+    "rgb_mean": 144.54
+  },
+  {
+    "id": 13,
+    "state_path": "dataset\\iter1\\archive_states\\arc_013.state",
+    "bucket": "974f2637d786",
+    "source": "ge_p7_ep2_s540",
+    "rgb_mean": 143.24
+  },
+  {
+    "id": 14,
+    "state_path": "dataset\\iter1\\archive_states\\arc_014.state",
+    "bucket": "6057c108f1ac",
+    "source": "ge_p7_ep2_s570",
+    "rgb_mean": 137.84
+  },
+  {
+    "id": 15,
+    "state_path": "dataset\\iter1\\archive_states\\arc_015.state",
+    "bucket": "d878b5646db8",
+    "source": "ge_p7_ep2_s930",
+    "rgb_mean": 137.73
+  },
+  {
+    "id": 16,
+    "state_path": "dataset\\iter1\\archive_states\\arc_016.state",
+    "bucket": "d538a445201d",
+    "source": "ge_p7_ep2_s960",
+    "rgb_mean": 139.08
+  },
+  {
+    "id": 17,
+    "state_path": "dataset\\iter1\\archive_states\\arc_017.state",
+    "bucket": "95c57bbb12ae",
+    "source": "ge_p7_ep2_s990",
+    "rgb_mean": 139.03
+  },
+  {
+    "id": 18,
+    "state_path": "dataset\\iter1\\archive_states\\arc_018.state",
+    "bucket": "f05e4b0fdf8c",
+    "source": "ge_p7_ep2_s1020",
+    "rgb_mean": 138.01
+  },
+  {
+    "id": 19,
+    "state_path": "dataset\\iter1\\archive_states\\arc_019.state",
+    "bucket": "55e49ad9b3ae",
+    "source": "ge_p7_ep2_s1050",
+    "rgb_mean": 108.35
+  },
+  {
+    "id": 20,
+    "state_path": "dataset\\iter1\\archive_states\\arc_020.state",
+    "bucket": "1764b9a96e8f",
+    "source": "ge_p7_ep2_s1680",
+    "rgb_mean": 147.83
+  },
+  {
+    "id": 21,
+    "state_path": "dataset\\iter1\\archive_states\\arc_021.state",
+    "bucket": "ba19a2284ee8",
+    "source": "ge_p4_ep3_s0",
+    "rgb_mean": 144.35
+  },
+  {
+    "id": 22,
+    "state_path": "dataset\\iter1\\archive_states\\arc_022.state",
+    "bucket": "6fff11f81bc7",
+    "source": "ge_p4_ep3_s30",
+    "rgb_mean": 142.71
+  },
+  {
+    "id": 23,
+    "state_path": "dataset\\iter1\\archive_states\\arc_023.state",
+    "bucket": "1d492c9285c8",
+    "source": "ge_p4_ep3_s60",
+    "rgb_mean": 143.49
+  },
+  {
+    "id": 24,
+    "state_path": "dataset\\iter1\\archive_states\\arc_024.state",
+    "bucket": "2d34c2c8d444",
+    "source": "ge_p4_ep3_s90",
+    "rgb_mean": 144.49
+  },
+  {
+    "id": 25,
+    "state_path": "dataset\\iter1\\archive_states\\arc_025.state",
+    "bucket": "bdf0ed49efe2",
+    "source": "ge_p4_ep3_s450",
+    "rgb_mean": 138.97
+  },
+  {
+    "id": 26,
+    "state_path": "dataset\\iter1\\archive_states\\arc_026.state",
+    "bucket": "64f697288bb1",
+    "source": "ge_p4_ep3_s540",
+    "rgb_mean": 141.44
+  },
+  {
+    "id": 27,
+    "state_path": "dataset\\iter1\\archive_states\\arc_027.state",
+    "bucket": "e4e3baf610c1",
+    "source": "ge_p4_ep3_s780",
+    "rgb_mean": 144.02
+  },
+  {
+    "id": 28,
+    "state_path": "dataset\\iter1\\archive_states\\arc_028.state",
+    "bucket": "6d63a7b0a4cc",
+    "source": "ge_p4_ep3_s810",
+    "rgb_mean": 143.77
+  },
+  {
+    "id": 29,
+    "state_path": "dataset\\iter1\\archive_states\\arc_029.state",
+    "bucket": "31f5519a9c1c",
+    "source": "ge_p4_ep3_s870",
+    "rgb_mean": 138.07
+  },
+  {
+    "id": 30,
+    "state_path": "dataset\\iter1\\archive_states\\arc_030.state",
+    "bucket": "db3526295640",
+    "source": "ge_p4_ep3_s900",
+    "rgb_mean": 136.55
+  },
+  {
+    "id": 31,
+    "state_path": "dataset\\iter1\\archive_states\\arc_031.state",
+    "bucket": "09b0894cce3b",
+    "source": "ge_p4_ep3_s930",
+    "rgb_mean": 136.3
+  },
+  {
+    "id": 32,
+    "state_path": "dataset\\iter1\\archive_states\\arc_032.state",
+    "bucket": "9abc6b62c0f1",
+    "source": "ge_p4_ep3_s960",
+    "rgb_mean": 138.39
+  },
+  {
+    "id": 33,
+    "state_path": "dataset\\iter1\\archive_states\\arc_033.state",
+    "bucket": "149d638105f6",
+    "source": "ge_p4_ep3_s990",
+    "rgb_mean": 138.21
+  },
+  {
+    "id": 34,
+    "state_path": "dataset\\iter1\\archive_states\\arc_034.state",
+    "bucket": "958948c5f13d",
+    "source": "ge_p4_ep3_s1020",
+    "rgb_mean": 142.33
+  },
+  {
+    "id": 35,
+    "state_path": "dataset\\iter1\\archive_states\\arc_035.state",
+    "bucket": "15edf14fa147",
+    "source": "ge_p4_ep3_s1050",
+    "rgb_mean": 138.61
+  },
+  {
+    "id": 36,
+    "state_path": "dataset\\iter1\\archive_states\\arc_036.state",
+    "bucket": "db57c38b5f4b",
+    "source": "ge_p4_ep3_s1140",
+    "rgb_mean": 140.11
+  },
+  {
+    "id": 37,
+    "state_path": "dataset\\iter1\\archive_states\\arc_037.state",
+    "bucket": "31ede47f28a9",
+    "source": "ge_p4_ep3_s1170",
+    "rgb_mean": 141.71
+  },
+  {
+    "id": 38,
+    "state_path": "dataset\\iter1\\archive_states\\arc_038.state",
+    "bucket": "6d5bb3e01537",
+    "source": "ge_p4_ep3_s1410",
+    "rgb_mean": 145.1
+  },
+  {
+    "id": 39,
+    "state_path": "dataset\\iter1\\archive_states\\arc_039.state",
+    "bucket": "9e6254489524",
+    "source": "ge_p4_ep3_s1530",
+    "rgb_mean": 145.14
+  },
+  {
+    "id": 40,
+    "state_path": "dataset\\iter1\\archive_states\\arc_040.state",
+    "bucket": "7617858012d4",
+    "source": "ge_p4_ep3_s1560",
+    "rgb_mean": 142.12
+  },
+  {
+    "id": 41,
+    "state_path": "dataset\\iter1\\archive_states\\arc_041.state",
+    "bucket": "abd19718400c",
+    "source": "ge_p4_ep3_s1590",
+    "rgb_mean": 140.71
+  },
+  {
+    "id": 42,
+    "state_path": "dataset\\iter1\\archive_states\\arc_042.state",
+    "bucket": "d637f3c7844b",
+    "source": "ge_p4_ep3_s1710",
+    "rgb_mean": 137.84
+  },
+  {
+    "id": 43,
+    "state_path": "dataset\\iter1\\archive_states\\arc_043.state",
+    "bucket": "1ff10c6edccd",
+    "source": "ge_p4_ep3_s1740",
+    "rgb_mean": 144.77
+  },
+  {
+    "id": 44,
+    "state_path": "dataset\\iter1\\archive_states\\arc_044.state",
+    "bucket": "933109d6f4ba",
+    "source": "ge_p4_ep3_s1770",
+    "rgb_mean": 145.19
+  },
+  {
+    "id": 45,
+    "state_path": "dataset\\iter1\\archive_states\\arc_045.state",
+    "bucket": "281480648a21",
+    "source": "ge_p29_ep4_s30",
+    "rgb_mean": 143.1
+  },
+  {
+    "id": 46,
+    "state_path": "dataset\\iter1\\archive_states\\arc_046.state",
+    "bucket": "fab98a77f5a2",
+    "source": "ge_p29_ep4_s480",
+    "rgb_mean": 141.53
+  },
+  {
+    "id": 47,
+    "state_path": "dataset\\iter1\\archive_states\\arc_047.state",
+    "bucket": "3e5790cf6b93",
+    "source": "ge_p29_ep4_s510",
+    "rgb_mean": 138.27
+  }
+]
